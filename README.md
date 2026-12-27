@@ -4,7 +4,7 @@
 
 ## [⬇️ Télécharger Baroud pour Android](https://github.com/ISMAIL12111/Baroud-APK/releases/latest/download/Baroud.apk)
 
-Version 0.7.0, 66 Mo. Gratuit, sans compte et sans publicité.
+Version 0.8.0, 66 Mo. Gratuit, sans compte et sans publicité.
 Pour les téléphones Android 7.1 ou plus récents (64 bits).
 
 ![Le menu de Baroud, avec Amina](images/menu.jpg)
@@ -28,11 +28,11 @@ Pour les téléphones Android 7.1 ou plus récents (64 bits).
 
 Reviens ici et installe la nouvelle version par-dessus l'ancienne : ta progression est gardée. Ne désinstalle pas le jeu, elle serait effacée.
 
-## Nouveau dans la 0.7.0
+## Nouveau dans la 0.8.0
 
-- Choisis ton nom.
-- Joue avec tes amis dans une room, sans Internet.
-- Duo et Escouade : relève ton coéquipier quand il tombe.
+- Cache-toi dans les hautes herbes ou dans une maison : les autres ne te voient plus. Tirer, frapper ou être touché te montre pendant 3 secondes.
+- Derrière une maison ou un arbre, on voit l'ombre des joueurs.
+- Vise près du centre du joystick, tire dès la moitié.
 
 ## Crédits
 
